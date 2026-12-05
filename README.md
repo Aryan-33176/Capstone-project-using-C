@@ -1,9 +1,9 @@
 # Student Record Management System using C
 
 > **Capstone Project – Programming in C**  
-> **Team Name:** [Enter Team Name]  
-> **Batch:** [Enter Batch Number]  
-> **Team Members:** [Enter Names and Roll Numbers]
+> **Team Name:** Tech Titans.  
+> **Batch:** 16.  
+> **Team Members:** Aryan Pathak (590033176) , Ritesh Bansal (590036924).
 
 ## 1. Project Title
 Student Record Management System using C
