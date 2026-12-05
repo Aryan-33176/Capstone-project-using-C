@@ -1,0 +1,17 @@
+flowchart TD
+    A([Start]) --> B[Display Menu]
+    B --> C[/Enter Choice/]
+    C --> D{Choice}
+    D -->|1| E[Add Student]
+    D -->|2| F[Display Records]
+    D -->|3| G[Search Student]
+    D -->|4| H[Update Student]
+    D -->|5| I[Delete Student]
+    D -->|0| J([Stop])
+    D -->|Other| K[Invalid Choice]
+    E --> B
+    F --> B
+    G --> B
+    H --> B
+    I --> B
+    K --> B
